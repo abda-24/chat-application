@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SignleR\\SignleR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|d:\\signler\\signler\\signler\\wwwroot\\js\\chat.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|solutionrelative:signler\\wwwroot\\js\\chat.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|d:\\signler\\signler\\signler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|solutionrelative:signler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|d:\\signler\\signler\\signler\\hubs\\chathup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|solutionrelative:signler\\hubs\\chathup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|d:\\signler\\signler\\signler\\wwwroot\\pages\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|solutionrelative:signler\\wwwroot\\pages\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|d:\\signler\\signler\\signler\\wwwroot\\pages\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|solutionrelative:signler\\wwwroot\\pages\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|d:\\signler\\signler\\signler\\models\\messagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F517F581-75FD-4F52-8A8D-3A90D2A17C44}|SignleR\\SignleR.csproj|solutionrelative:signler\\models\\messagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.css",
+              "DocumentMoniker": "D:\\SignleR\\SignleR\\SignleR\\wwwroot\\pages\\main.css",
+              "RelativeDocumentMoniker": "SignleR\\wwwroot\\pages\\main.css",
+              "ToolTip": "D:\\SignleR\\SignleR\\SignleR\\wwwroot\\pages\\main.css",
+              "RelativeToolTip": "SignleR\\wwwroot\\pages\\main.css",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAmwIgDAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-28T17:01:46.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SignleR\\SignleR\\SignleR\\Program.cs",
+              "RelativeDocumentMoniker": "SignleR\\Program.cs",
+              "ToolTip": "D:\\SignleR\\SignleR\\SignleR\\Program.cs",
+              "RelativeToolTip": "SignleR\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:36:20.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\SignleR\\SignleR\\SignleR\\wwwroot\\pages\\index.html",
+              "RelativeDocumentMoniker": "SignleR\\wwwroot\\pages\\index.html",
+              "ToolTip": "D:\\SignleR\\SignleR\\SignleR\\wwwroot\\pages\\index.html",
+              "RelativeToolTip": "SignleR\\wwwroot\\pages\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-28T14:46:51.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MessageModel.cs",
+              "DocumentMoniker": "D:\\SignleR\\SignleR\\SignleR\\Models\\MessageModel.cs",
+              "RelativeDocumentMoniker": "SignleR\\Models\\MessageModel.cs",
+              "ToolTip": "D:\\SignleR\\SignleR\\SignleR\\Models\\MessageModel.cs",
+              "RelativeToolTip": "SignleR\\Models\\MessageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:41:08.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatHup.cs",
+              "DocumentMoniker": "D:\\SignleR\\SignleR\\SignleR\\Hubs\\ChatHup.cs",
+              "RelativeDocumentMoniker": "SignleR\\Hubs\\ChatHup.cs",
+              "ToolTip": "D:\\SignleR\\SignleR\\SignleR\\Hubs\\ChatHup.cs",
+              "RelativeToolTip": "SignleR\\Hubs\\ChatHup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:29:20.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Chat.js",
+              "DocumentMoniker": "D:\\SignleR\\SignleR\\SignleR\\wwwroot\\js\\Chat.js",
+              "RelativeDocumentMoniker": "SignleR\\wwwroot\\js\\Chat.js",
+              "ToolTip": "D:\\SignleR\\SignleR\\SignleR\\wwwroot\\js\\Chat.js*",
+              "RelativeToolTip": "SignleR\\wwwroot\\js\\Chat.js*",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-28T14:26:06.046Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
